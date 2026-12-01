@@ -5,8 +5,8 @@ PR's op individuele leveranciers welkom — bewerk het JSON-bestand in deze map.
 
 | Slug | Naam | Markup €/kWh | Maandfee € | Resolutie | Gas €/m³ |
 |------|------|-------------:|-----------:|----------:|---------:|
-| [`anwb-energie`](anwb-energie.json) | ANWB Energie | 0.0200 | 7.00 | 60 min | 1.788 |
-| [`budget-energie`](budget-energie.json) | Budget Energie | 0.0168 | 5.99 | 60 min | 1.793 |
+| [`anwb-energie`](anwb-energie.json) | ANWB Energie | 0.0200 | 7.00 | 60 min | 1.787 |
+| [`budget-energie`](budget-energie.json) | Budget Energie | 0.0168 | 5.99 | 60 min | 1.792 |
 | [`clean-energy`](clean-energy.json) | Clean Energy | 0.0182 | 6.05 | 60 min | — |
 | [`coolblue-energie`](coolblue-energie.json) | Coolblue Energie | 0.0200 | 7.49 | 15 min | — |
 | [`easyenergy`](easyenergy.json) | easyEnergy | 0.0218 | 7.00 | 15 min | 1.807 |
@@ -23,13 +23,13 @@ PR's op individuele leveranciers welkom — bewerk het JSON-bestand in deze map.
 | [`hegg-energy`](hegg-energy.json) | Hegg Energy | 0.0339 | 7.50 | 15 min | — |
 | [`innova`](innova.json) | Innova | 0.0251 | 7.96 | 60 min | — |
 | [`nextenergy`](nextenergy.json) | NextEnergy | 0.0219 | 5.99 | 60 min | 1.808 |
-| [`powerpeers`](powerpeers.json) | Powerpeers | 0.0100 | 6.25 | 15 min | 1.811 |
+| [`powerpeers`](powerpeers.json) | Powerpeers | 0.0100 | 6.25 | 15 min | 1.810 |
 | [`pure-energie`](pure-energie.json) | Pure Energie | 0.0200 | 6.05 | 60 min | 1.827 |
 | [`quatt`](quatt.json) | Quatt | 0.0182 | 7.50 | 60 min | — |
 | [`samsam`](samsam.json) | SamSam | 0.0339 | 7.99 | 15 min | — |
 | [`tibber`](tibber.json) | Tibber | 0.0180 | 6.99 | 15 min | 1.803 |
-| [`vandebron`](vandebron.json) | Vandebron | 0.0257 | 7.00 | 60 min | 1.835 |
+| [`vandebron`](vandebron.json) | Vandebron | 0.0257 | 7.00 | 60 min | 1.834 |
 | [`vattenfall`](vattenfall.json) | Vattenfall | 0.0255 | 7.95 | 60 min | — |
 | [`vrijopnaam`](vrijopnaam.json) | Vrijopnaam | 0.0175 | 8.00 | 60 min | 1.808 |
 | [`zondergas`](zondergas.json) | ZonderGas | 0.0340 | 6.49 | 15 min | — |
-| [`zonneplan`](zonneplan.json) | Zonneplan | 0.0200 | 6.25 | 15 min | 1.796 |
+| [`zonneplan`](zonneplan.json) | Zonneplan | 0.0200 | 6.25 | 15 min | 1.795 |
