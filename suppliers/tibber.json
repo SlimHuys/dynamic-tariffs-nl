@@ -1,6 +1,6 @@
 {
     "$schema": "https://slimhuys.nl/schemas/dynamic-tariffs-nl/v2.json",
-    "generated_at": "2026-12-01T04:00:09+01:00",
+    "generated_at": "2026-12-02T04:00:09+01:00",
     "source_url": "https://slimhuys.nl/v1/suppliers",
     "license": "CC-BY-4.0",
     "maintainer": "SlimHuys (https://slimhuys.nl)",
@@ -9,7 +9,7 @@
         "name": "Tibber",
         "active": true,
         "official_api": true,
-        "effective_from": "2026-11-30",
+        "effective_from": "2026-12-01",
         "verified_at": "2026-11-27",
         "sources": [
             "https://tibber.com/nl/energiecontract",
@@ -21,7 +21,7 @@
             "monthly_fee_eur": 6.99,
             "monthly_fee_electricity_only_eur": null
         },
-        "default_gas_rate_eur_m3": 1.8026,
+        "default_gas_rate_eur_m3": 1.8139,
         "gas_markup_eur_per_m3": 0.0749,
         "pricing_spec": {
             "version": 1,
@@ -674,6 +674,16 @@
                     "monthly_fee_electricity_only_eur": null
                 },
                 "default_gas_rate_eur_m3": 1.8033
+            },
+            {
+                "effective_from": "2026-11-30",
+                "params": {
+                    "billing_resolution_minutes": 15,
+                    "markup_eur_per_kwh": 0.018,
+                    "monthly_fee_eur": 6.99,
+                    "monthly_fee_electricity_only_eur": null
+                },
+                "default_gas_rate_eur_m3": 1.8026
             }
         ]
     }
