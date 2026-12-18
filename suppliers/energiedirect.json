@@ -1,6 +1,6 @@
 {
     "$schema": "https://slimhuys.nl/schemas/dynamic-tariffs-nl/v2.json",
-    "generated_at": "2026-12-17T04:00:11+01:00",
+    "generated_at": "2026-12-18T04:00:12+01:00",
     "source_url": "https://slimhuys.nl/v1/suppliers",
     "license": "CC-BY-4.0",
     "maintainer": "SlimHuys (https://slimhuys.nl)",
@@ -9,10 +9,10 @@
         "name": "Energiedirect",
         "active": true,
         "official_api": false,
-        "effective_from": "2018-01-01",
-        "verified_at": "2025-12-17",
+        "effective_from": "2027-01-01",
+        "verified_at": "2026-12-17",
         "sources": [
-            "https://docs.google.com/spreadsheets/d/1H0E8g6P-ydWYRYUAfELzpnIHBMqae3Ul8uNKU3d1s1Y"
+            "https://www.energiedirect.nl/zonnepanelen/salderen/salderingsregeling-2027"
         ],
         "params": {
             "billing_resolution_minutes": 60,
@@ -48,14 +48,25 @@
             "delivered": {
                 "strategy": "feedin_market_minus",
                 "params": {
-                    "fee_eur_per_kwh": 0.0205,
+                    "fee_eur_per_kwh": 0,
                     "fee_includes_vat": false
                 }
             }
         },
-        "formula": "**Afnemen (per kWh):**\n  EPEX-uurprijs\n  + Energiebelasting (tax_rates) — Energiebelasting\n  × (1 + 21% btw (tax_rates)) — 21% btw\n  + €0,0205 — Energiedirect-handling-fee\n\n**Teruglevering (per kWh):**\n  max(0, EPEX-kwartier − €0,0205 ex. btw) × 1,21 (incl. btw)",
+        "formula": "**Afnemen (per kWh):**\n  EPEX-uurprijs\n  + Energiebelasting (tax_rates) — Energiebelasting\n  × (1 + 21% btw (tax_rates)) — 21% btw\n  + €0,0205 — Energiedirect-handling-fee\n\n**Teruglevering (per kWh):**\n  max(0, EPEX-kwartier − €0,0000 ex. btw) × 1,21 (incl. btw)",
         "signup_url": null,
-        "notes": "Added 2025-12-17 (community-sheet). Vastrecht gas €5,49 (afwijkend). Saldering onbekend; TLV = marktprijs ex BTW − 2,050 ct.",
-        "history": []
+        "notes": "Per 1-1-2027 verkoopvergoeding €0 per kWh (energiedirect.nl, salderingsregeling 2027): teruglevering = beursprijs. Wel altijd inkoopvergoeding op afname, ook bij meer teruglevering dan verbruik.",
+        "history": [
+            {
+                "effective_from": "2018-01-01",
+                "params": {
+                    "billing_resolution_minutes": 60,
+                    "markup_eur_per_kwh": 0.0205,
+                    "monthly_fee_eur": 6.99,
+                    "monthly_fee_electricity_only_eur": null
+                },
+                "default_gas_rate_eur_m3": null
+            }
+        ]
     }
 }

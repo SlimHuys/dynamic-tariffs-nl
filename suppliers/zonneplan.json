@@ -1,6 +1,6 @@
 {
     "$schema": "https://slimhuys.nl/schemas/dynamic-tariffs-nl/v2.json",
-    "generated_at": "2026-12-17T04:00:11+01:00",
+    "generated_at": "2026-12-18T04:00:12+01:00",
     "source_url": "https://slimhuys.nl/v1/suppliers",
     "license": "CC-BY-4.0",
     "maintainer": "SlimHuys (https://slimhuys.nl)",
@@ -9,11 +9,11 @@
         "name": "Zonneplan",
         "active": true,
         "official_api": false,
-        "effective_from": "2026-12-16",
-        "verified_at": "2026-07-29",
+        "effective_from": "2027-01-01",
+        "verified_at": "2026-12-17",
         "sources": [
-            "https://docs.google.com/spreadsheets/d/1H0E8g6P-ydWYRYUAfELzpnIHBMqae3Ul8uNKU3d1s1Y",
-            "https://zonneplan.nl/dynamische-stroomtarieven"
+            "https://www.zonneplan.nl/energie/wijzigingen-in-onze-productvoorwaarden-2027",
+            "https://www.zonneplan.nl/energie/zonnepanelen"
         ],
         "params": {
             "billing_resolution_minutes": 15,
@@ -21,7 +21,7 @@
             "monthly_fee_eur": 6.25,
             "monthly_fee_electricity_only_eur": null
         },
-        "default_gas_rate_eur_m3": 1.6413,
+        "default_gas_rate_eur_m3": 1.5997,
         "gas_markup_eur_per_m3": null,
         "pricing_spec": {
             "version": 1,
@@ -52,13 +52,15 @@
                     "markup": 0.02,
                     "bonus_pct": 0.1,
                     "daytime_only": true,
-                    "annual_cap_kwh": 7500
+                    "annual_cap_kwh": 7500,
+                    "markup_bonus_only": true,
+                    "bonus_positive_only": true
                 }
             }
         },
-        "formula": "**Afnemen (per kWh):**\n  EPEX-kwartierprijs\n  + Energiebelasting (tax_rates) — Energiebelasting\n  × (1 + 21% btw (tax_rates)) — 21% btw\n  + €0,0200 — Zonneplan-handling-fee\n\n**Teruglevering (per kWh):**\n  EPEX × 1,21 + €0,0200 (incl. btw, ook bij negatieve prijs); Zonnebonus +10% tijdens zonuren tot 7500 kWh/jaar",
+        "formula": "**Afnemen (per kWh):**\n  EPEX-kwartierprijs\n  + Energiebelasting (tax_rates) — Energiebelasting\n  × (1 + 21% btw (tax_rates)) — 21% btw\n  + €0,0200 — Zonneplan-handling-fee\n\n**Teruglevering (per kWh):**\n  EPEX × 1,21 (marktprijs incl. btw); Zonnebonus: (EPEX × 1,21 + €0,0200) × 1,10 tijdens zonuren bij een positieve prijs tot 7500 kWh/jaar",
         "signup_url": "https://www.zonneplan.nl",
-        "notes": "Kwartierprijzen per 1-8-2026 (was uur). Verified 2026-07-29: Zonneplan communiceert dat alleen de afrekenmethode wijzigt en de contractvoorwaarden gelijk blijven, dus opslag (2,00 ct), vastrecht (EUR 6,25) en Zonnebonus (10%, cap 7500 kWh, zonuren) erven ongewijzigd van de vorige versie. Bronnen: bright.nl 2026-07, eerlijkverbruik.nl 2026-07.",
+        "notes": "Per 1-1-2027 (productvoorwaarden 2027, zonneplan.nl 30-11-2026): de teruggegeven inkoopvergoeding (2 ct incl. btw) is onderdeel van de Zonnebonus. Bonus = (marktprijs + inkoopvergoeding) + 10%, alleen in zonuren en alleen als marktprijs + inkoopvergoeding positief is, tot 7.500 kWh/jaar; daarbuiten alleen de marktprijs. Geen terugleverkosten. Maandvloer (\"over een maand nooit negatief\") en de cap zijn niet per kwartier gemodelleerd. Of de 10% over marktprijs + vergoeding gaat of alleen over de vergoeding is niet letterlijk bevestigd; we houden het model van 2026 aan.",
         "history": [
             {
                 "effective_from": "2018-01-01",
@@ -1199,6 +1201,26 @@
                     "monthly_fee_electricity_only_eur": null
                 },
                 "default_gas_rate_eur_m3": 1.6441
+            },
+            {
+                "effective_from": "2026-12-16",
+                "params": {
+                    "billing_resolution_minutes": 15,
+                    "markup_eur_per_kwh": 0.02,
+                    "monthly_fee_eur": 6.25,
+                    "monthly_fee_electricity_only_eur": null
+                },
+                "default_gas_rate_eur_m3": 1.6413
+            },
+            {
+                "effective_from": "2026-12-17",
+                "params": {
+                    "billing_resolution_minutes": 15,
+                    "markup_eur_per_kwh": 0.02,
+                    "monthly_fee_eur": 6.25,
+                    "monthly_fee_electricity_only_eur": null
+                },
+                "default_gas_rate_eur_m3": 1.5997
             }
         ]
     }
